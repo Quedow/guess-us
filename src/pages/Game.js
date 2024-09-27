@@ -6,7 +6,7 @@ import Footer from "../components/Footer";
 import Popup from "../components/Popup";
 import io from 'socket.io-client';
 
-const ENDPOINT = "https://guess-us.onrender.com";
+const ENDPOINT = "https://guess-us-39pb.onrender.com";
 // const ENDPOINT = "http://localhost:5000";
 const socket = io(ENDPOINT, { autoConnect: false });
 
